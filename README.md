@@ -1,154 +1,168 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08090B,45:17140D,100:9A7B3F&height=220&section=header&text=SAMITH%20SHIVAKUMAR&fontSize=42&fontColor=F2D99A&fontAlign=middle&fontFamily=Georgia" alt="Samith Shivakumar — AI and software engineering" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:123B4A,100:2DD4BF&height=220&section=header&text=SAMITH%20SHIVAKUMAR&fontSize=43&fontColor=FFFFFF&fontAlign=middle&fontFamily=JetBrains%20Mono" alt="Samith Shivakumar"/>
 
-  <br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=2DD4BF&center=true&vCenter=true&width=780&lines=AI%2FML+Engineer+%7C+B.Tech+AI%2BML;LLMs+%7C+RAG+%7C+Generative+AI;Computer+Vision+%7C+Backend+Systems;From+Prototype+to+Production" alt="AI/ML, Generative AI, and Computer Vision"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Building+intelligent+systems;Turning+ideas+into+working+software;Exploring+AI%2C+vision+and+robotics" alt="Animated introduction: building intelligent systems, software, AI, computer vision, and robotics" />
+<br/>
 
-  <br/><br/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-07111F?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF)](https://sam29w.github.io/My-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-07111F?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://www.linkedin.com/in/samith-shivakumar-98901430a)
+[![Email](https://img.shields.io/badge/EMAIL-07111F?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:samithshivakumar1@gmail.com)
+[![Resume](https://img.shields.io/badge/RESUME-07111F?style=for-the-badge&logo=readdotcv&logoColor=2DD4BF)](https://github.com/Sam29W/Resume)
 
-  <a href="https://sam29w.github.io/My-Portfolio/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/samith-shivakumar-98901430a">
-    <img src="https://img.shields.io/badge/LINKEDIN-181818?style=for-the-badge&logo=linkedin&logoColor=C9A96E" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Sam29W?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-181818?style=for-the-badge&logo=github&logoColor=C9A96E" alt="Explore projects"/>
-  </a>
+<br/><br/>
 
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=Sam29W&style=flat-square&color=C9A96E&label=PROFILE+VISITS" alt="Cumulative profile visits"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/Sam29W?style=flat-square&color=C9A96E&label=FOLLOWERS" alt="GitHub followers"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSam29W&query=%24.public_repos&label=PUBLIC%20REPOS&color=C9A96E&style=flat-square" alt="Public repository count"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Sam29W&style=for-the-badge&color=0e7490&label=PROFILE+VISITS)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSam29W&query=%24.public_repos&label=PUBLIC+REPOS&style=for-the-badge&color=0e7490)
+![Followers](https://img.shields.io/github/followers/Sam29W?style=for-the-badge&color=0e7490&label=FOLLOWERS)
 
 </div>
 
-<p align="center">
-  <sub>Profile visits are a cumulative third-party page-view count, not unique people. GitHub does not reveal who viewed a profile.</sub>
-</p>
+## `> whoami`
 
----
+```python
+samith = {
+    "role": "AI/ML Engineer",
+    "education": "B.Tech AI & ML @ Jain (Deemed-to-be University)",
+    "location": "Bengaluru, India",
+    "currently": ["LLM integrations", "Generative AI", "RAG", "Full-stack systems"],
+    "also_working_on": ["Computer vision", "Robotics", "AI evaluation"],
+    "goal": "Build reliable AI systems that create measurable impact."
+}
+```
 
-## About
-
-I'm a B.Tech Artificial Intelligence and Machine Learning student at Jain University, Bengaluru. I like building practical software and exploring how AI can make it more useful.
-
-My interests include **applied AI, computer vision, backend systems, full-stack development, and robotics**. I enjoy taking an idea from a rough prototype to a working, understandable system.
-
----
-
-## Featured work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sam29W/recruitment-automation-agent">01 · Recruitment Automation Agent</a></h3>
-      <p>Turns recruiter instructions into hiring workflows, with a review-and-confirm step, candidate monitor, and audit log.</p>
-      <p><strong>Python · FastAPI · SQLite · NLP</strong></p>
-      <a href="https://recruitment-automation-agent.vercel.app">↗ Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sam29W/Sally5">02 · CheckoutKit</a></h3>
-      <p>A checkout platform concept for Indian D2C merchants, covering OTP sign-in, orders, payment orchestration, and COD-risk scoring.</p>
-      <p><strong>NestJS · SvelteKit · PostgreSQL · Redis</strong></p>
-      <a href="https://github.com/Sam29W/Sally5">↗ Source and architecture</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sam29W/Indian-Automotive-WebScrapper">03 · Automotive Market Explorer</a></h3>
-      <p>A full-stack vehicle-listing data project with relational filters, SQLite storage, and a natural-language query helper.</p>
-      <p><strong>Node.js · SQLite · JavaScript</strong></p>
-      <a href="https://github.com/Sam29W/Indian-Automotive-WebScrapper">↗ Explore the project</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sam29W/YOLO-Models">04 · YOLO Object Detection</a></h3>
-      <p>A hands-on computer-vision project exploring YOLO-based object detection.</p>
-      <p><strong>Python · YOLO · Computer Vision</strong></p>
-      <a href="https://github.com/Sam29W/YOLO-Models">↗ View source</a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Sam29W?tab=repositories">More projects on GitHub →</a>
-</p>
-
----
-
-## GitHub, at a glance
+I engineer AI systems from model behavior to production infrastructure. My work spans fine-tuned LLM chatbots, RAG pipelines, adversarial prompt evaluation, computer vision, REST APIs, PostgreSQL, cloud deployment, and full-stack applications.
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6&custom_title=PUBLIC%20GITHUB%20STATS" alt="Public GitHub contribution and repository statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=C9A96E&text_color=D6D6D6" alt="Most-used public repository languages"/>
-
-  <br/><br/>
-
-  <img width="75%" src="https://streak-stats.demolab.com?user=Sam29W&theme=transparent&hide_border=true&ring=C9A96E&fire=C9A96E&currStreakLabel=C9A96E&sideLabels=D6D6D6&dates=999999" alt="GitHub contribution streak"/>
-
-  <br/><br/>
-
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub contribution activity summary"/>
+| `MEASURABLE IMPACT` | `ENGINEERING RANGE` | `PRODUCTION` |
+|:---:|:---:|:---:|
+| **14% → 6–7%** RTO | **LLM · NLP · CV** | **AWS · Supabase · Vercel** |
+| **1-day** courier delivery | **PyTorch · YOLO · RAG** | **PostgreSQL · REST · Webhooks** |
+| **5–6%** revenue contribution | **React Native · Expo** | **CRM · dashboards · analytics** |
 
 </div>
 
-<p align="center">
-  <sub>Stats reflect public GitHub data and may be cached by their providers. Language cards describe repository contents, not proficiency.</sub>
-</p>
+---
+
+## 🚀 Featured builds
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Recruitment Automation Agent**](https://github.com/Sam29W/recruitment-automation-agent) | AI-assisted hiring workflows with candidate monitoring and an auditable review-and-confirm process. | `Python` `FastAPI` `SQLite` `NLP` |
+| [**Resume ATS Checker**](https://github.com/Sam29W/resume-ats-checker) | A deployed resume-analysis application for evaluating ATS compatibility. | `TypeScript` `React` `NLP` |
+| [**Sally5**](https://github.com/Sam29W/Sally5) | Customer-engagement product supporting the transition from custom projects to reusable engagement workflows. | `TypeScript` `AI` `APIs` |
+| [**Spam Email Detector**](https://github.com/Sam29W/spam-email-detector) | Full-stack email classification system with real-time detection and detailed analytics. | `Python` `React` `ML` |
+| [**Automotive Market Explorer**](https://github.com/Sam29W/Indian-Automotive-WebScrapper) | Full-stack vehicle data pipeline with relational filtering, SQLite storage and natural-language querying. | `Python` `Selenium` `BeautifulSoup` `SQLite` |
+| [**YOLO Object Detection**](https://github.com/Sam29W/YOLO-Models) | Real-time object detection built around a YOLO vision pipeline. | `Python` `YOLO` `OpenCV` `PyTorch` |
+
+<div align="center">
+
+[![View all repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-123B4A?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Sam29W?tab=repositories)
+[![Live portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-123B4A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://sam29w.github.io/My-Portfolio/)
+
+</div>
 
 ---
 
-## Tools I reach for
+## 🧠 What I work with
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=C9A96E" alt="Python"/>
-  <img src="https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=C9A96E" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=C9A96E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=C9A96E" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-181818?style=for-the-badge&logo=nodedotjs&logoColor=C9A96E" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/NestJS-181818?style=for-the-badge&logo=nestjs&logoColor=C9A96E" alt="NestJS"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-181818?style=for-the-badge&logo=postgresql&logoColor=C9A96E" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Computer_Vision-181818?style=for-the-badge&logo=opencv&logoColor=C9A96E" alt="Computer vision"/>
+
+### AI & Machine Learning
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&perline=8" alt="Python, PyTorch, TensorFlow, and Scikit-Learn"/>
+<br/>
+`LLMs` `RAG` `LangChain` `Hugging Face` `Fine-tuning` `Prompt engineering` `Red-teaming` `Vector databases`
+
+### Computer Vision & Robotics
+`YOLOv8` `OpenCV` `TensorRT` `Sensor integration` `ROS2` `Arduino` `Raspberry Pi`
+
+### Software & Infrastructure
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,express,flask,postgres,mysql,mongodb&perline=9" alt="TypeScript, JavaScript, Node.js, React, Express, Flask, PostgreSQL, MySQL, MongoDB"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,supabase,vercel,docker,git,github,vscode,postman&perline=8" alt="AWS, Supabase, Vercel, Docker, Git, GitHub, VS Code, Postman"/>
+
+### Data & Analytics
+`Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter` `Google Colab` `Google Sheets` `EDA` `Data pipelines`
+
 </div>
 
 <details>
-  <summary>More areas I'm exploring</summary>
-  <p>Machine learning · REST APIs · MongoDB · Git · GitHub Actions · Robotics · Automation</p>
+<summary><b>Complete technology toolkit</b></summary>
+
+- **Languages:** Python, SQL, JavaScript, TypeScript, Node.js, HTML, CSS, Bash
+- **ML:** Scikit-Learn, XGBoost, feature engineering, model evaluation, hyperparameter tuning
+- **Deep learning:** PyTorch, TensorFlow, CNNs, transformers
+- **GenAI:** DeepSeek, LLM fine-tuning, RAG, embeddings, FAISS, ChromaDB, LangChain, AI agents
+- **Vision:** YOLOv8, OpenCV, TensorRT, image processing
+- **Databases:** PostgreSQL, MySQL, MongoDB, Neo4j, Supabase, Neon
+- **Cloud:** AWS, Supabase, Vercel, Hugging Face Spaces
+- **Mobile:** React Native, Expo, Firebase Cloud Messaging
+- **Commerce:** Shopify, Delhivery, EasyEcom, Kwik Engage, Meta Ads Manager
+
 </details>
 
 ---
 
-## What I'm working toward
+## 📊 GitHub analytics
 
-- Building AI applications that solve concrete problems.
-- Getting better at reliable APIs, testing, and system design.
-- Exploring computer vision and robotics through hands-on projects.
-- Collaborating on meaningful software and open-source work.
+<div align="center">
 
-I'm open to **AI/ML internships, software development opportunities, and thoughtful collaboration**.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07111F&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9&ring_color=2DD4BF" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=10&hide_border=true&bg_color=07111F&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Sam29W&theme=transparent&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub profile summary"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sam29W&theme=github_dark" alt="Repositories per language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sam29W&theme=github_dark" alt="Commits per language"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sam29W&bg_color=07111F&color=2DD4BF&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+
+</div>
+
+<sub>GitHub cards are generated from public repository data and may be cached. Language statistics represent repository code, not personal proficiency.</sub>
 
 ---
 
+## 🧭 Experience snapshot
+
+**AI Integration Engineer Intern · Betterhood** · *Jul 2026 – Present*
+
+Built and deployed LLM products, fine-tuned a DeepSeek chatbot, architected PostgreSQL/Supabase infrastructure, shipped React Native applications, migrated data across AWS/Supabase/Vercel, and automated operational workflows.
+
+**AI Prompt Engineer · Handshake AI** · *Jul 2026 – Present*
+
+Designed adversarial prompts, red-teamed multiple LLMs, and documented failure patterns to improve model reliability and consistency.
+
+**Python Developer Intern · Internify** · *May 2026 – Jul 2026*
+Created Python tooling, REST integrations, backend utilities, AI applications, and data pipelines.
+
+---
+
+## 🤝 Let's build
+
+I’m open to **AI/ML internships, software engineering opportunities, and technically ambitious collaborations**.
+
 <div align="center">
-  <a href="https://sam29w.github.io/My-Portfolio/">
-    <img src="https://img.shields.io/badge/LET'S%20BUILD%20SOMETHING-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Visit my portfolio"/>
-  </a>
 
-  <br/><br/>
+[![Say hello](https://img.shields.io/badge/SAY_HELLO-2DD4BF?style=for-the-badge&logo=gmail&logoColor=07111F)](mailto:samithshivakumar1@gmail.com)
+[![Connect on LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/samith-shivakumar-98901430a)
 
-  <sub>AI / ML · COMPUTER VISION · SOFTWARE ENGINEERING · ROBOTICS</sub>
+<br/><br/>
 
-  <br/><br/>
+**AI / ML · Generative AI · Computer Vision · Full-stack engineering · Robotics**
 
-  <i>Building with purpose. Learning through implementation.</i>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:123B4A,100:07111F&height=110&section=footer"/>
 
-  <br/><br/>
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9A7B3F,50:17140D,100:08090B&height=110&section=footer" alt="Gold and black footer"/>
 </div>
