@@ -1,16 +1,10 @@
-<!--
-  SAMITH SHIVAKUMAR | LUXURY GITHUB PROFILE
-  Theme: Midnight Black + Champagne Gold
-  Repository: https://github.com/Sam29W/Sam29W
--->
-
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08090B,45:17140D,100:9A7B3F&height=220&section=header&text=SAMITH%20SHIVAKUMAR&fontSize=42&fontColor=F2D99A&fontAlign=middle&fontFamily=Georgia" alt="Samith Shivakumar header banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08090B,45:17140D,100:9A7B3F&height=220&section=header&text=SAMITH%20SHIVAKUMAR&fontSize=42&fontColor=F2D99A&fontAlign=middle&fontFamily=Georgia" alt="Samith Shivakumar — AI and software engineering" />
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1000&color=C9A96E&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Exploring+real-world+AI+applications;Shipping+practical+software+solutions" alt="Typing banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Building+intelligent+systems;Turning+ideas+into+working+software;Exploring+AI%2C+vision+and+robotics" alt="Animated introduction: building intelligent systems, software, AI, computer vision, and robotics" />
 
   <br/><br/>
 
@@ -21,247 +15,129 @@
     <img src="https://img.shields.io/badge/LINKEDIN-181818?style=for-the-badge&logo=linkedin&logoColor=C9A96E" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Sam29W?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-181818?style=for-the-badge&logo=github&logoColor=C9A96E" alt="Repositories"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-181818?style=for-the-badge&logo=github&logoColor=C9A96E" alt="Explore projects"/>
   </a>
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=Sam29W&style=flat-square&color=C9A96E&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Sam29W&style=flat-square&color=C9A96E&label=PROFILE+VISITS" alt="Cumulative profile visits"/>
   &nbsp;
   <img src="https://img.shields.io/github/followers/Sam29W?style=flat-square&color=C9A96E&label=FOLLOWERS" alt="GitHub followers"/>
   &nbsp;
-  <img src="https://img.shields.io/github/stars/Sam29W?style=flat-square&color=C9A96E&label=TOTAL+STARS" alt="GitHub stars"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSam29W&query=%24.public_repos&label=PUBLIC%20REPOS&color=C9A96E&style=flat-square" alt="Public repository count"/>
 
 </div>
 
+<p align="center">
+  <sub>Profile visits are a cumulative third-party page-view count, not unique people. GitHub does not reveal who viewed a profile.</sub>
+</p>
+
 ---
 
-## 01 / ENGINEERING OVERVIEW
+## About
 
-> **Intelligence meets engineering.**
->
-> Building practical software, exploring intelligent systems, and continuously improving the craft of software development.
+I'm a B.Tech Artificial Intelligence and Machine Learning student at Jain University, Bengaluru. I like building practical software and exploring how AI can make it more useful.
 
-I'm a B.Tech Artificial Intelligence and Machine Learning student at Jain University, Bengaluru, interested in applying AI to real-world problems.
+My interests include **applied AI, computer vision, backend systems, full-stack development, and robotics**. I enjoy taking an idea from a rough prototype to a working, understandable system.
 
-My work and learning span computer vision, machine learning, backend systems, full-stack development and robotics. I enjoy exploring both the intelligence behind a system and the software required to deliver it reliably.
+---
+
+## Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>◈ CORE FOCUS</strong><br/><br/>
-      Machine Learning<br/>
-      Computer Vision<br/>
-      Applied AI<br/>
-      Software Engineering
+      <h3><a href="https://github.com/Sam29W/recruitment-automation-agent">01 · Recruitment Automation Agent</a></h3>
+      <p>Turns recruiter instructions into hiring workflows, with a review-and-confirm step, candidate monitor, and audit log.</p>
+      <p><strong>Python · FastAPI · SQLite · NLP</strong></p>
+      <a href="https://recruitment-automation-agent.vercel.app">↗ Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <strong>◈ ENGINEERING INTERESTS</strong><br/><br/>
-      Backend Architecture<br/>
-      AI Application Development<br/>
-      Automation<br/>
-      Robotics & Humanoids
+      <h3><a href="https://github.com/Sam29W/Sally5">02 · CheckoutKit</a></h3>
+      <p>A checkout platform concept for Indian D2C merchants, covering OTP sign-in, orders, payment orchestration, and COD-risk scoring.</p>
+      <p><strong>NestJS · SvelteKit · PostgreSQL · Redis</strong></p>
+      <a href="https://github.com/Sam29W/Sally5">↗ Source and architecture</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sam29W/Indian-Automotive-WebScrapper">03 · Automotive Market Explorer</a></h3>
+      <p>A full-stack vehicle-listing data project with relational filters, SQLite storage, and a natural-language query helper.</p>
+      <p><strong>Node.js · SQLite · JavaScript</strong></p>
+      <a href="https://github.com/Sam29W/Indian-Automotive-WebScrapper">↗ Explore the project</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sam29W/YOLO-Models">04 · YOLO Object Detection</a></h3>
+      <p>A hands-on computer-vision project exploring YOLO-based object detection.</p>
+      <p><strong>Python · YOLO · Computer Vision</strong></p>
+      <a href="https://github.com/Sam29W/YOLO-Models">↗ View source</a>
     </td>
   </tr>
 </table>
 
----
-
-## 02 / GITHUB ANALYTICS
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6&include_all_commits=true&custom_title=SAMITH%27S%20GITHUB%20STATS" alt="GitHub stats" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C9A96E&text_color=D6D6D6" alt="Top languages" />
-
-  <br/><br/>
-
-  <img width="75%" src="https://streak-stats.demolab.com?user=Sam29W&theme=transparent&hide_border=true&ring=C9A96E&fire=C9A96E&currStreakLabel=C9A96E&sideLabels=D6D6D6&dates=999999" alt="GitHub streak stats" />
-
-  <br/><br/>
-
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub profile contribution summary"/>
-
-</div>
-
 <p align="center">
-  <sub>Repository and contribution data may depend on GitHub visibility, provider caching and widget availability.</sub>
+  <a href="https://github.com/Sam29W?tab=repositories">More projects on GitHub →</a>
 </p>
 
 ---
 
-## 03 / SELECTED ENGINEERING PROJECTS
+## GitHub, at a glance
 
 <div align="center">
 
-  <a href="https://github.com/Sam29W/YOLO-Models">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sam29W&repo=YOLO-Models&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6" alt="YOLO Models project card" />
-  </a>
-  <a href="https://github.com/Sam29W/Sally5">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sam29W&repo=Sally5&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6" alt="Sally5 project card" />
-  </a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6&custom_title=PUBLIC%20GITHUB%20STATS" alt="Public GitHub contribution and repository statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=C9A96E&text_color=D6D6D6" alt="Most-used public repository languages"/>
 
-  <a href="https://github.com/Sam29W/smartcart">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sam29W&repo=smartcart&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6" alt="Smartcart project card" />
-  </a>
-  <a href="https://github.com/Sam29W/Humanoid">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Sam29W&repo=Humanoid&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6" alt="Humanoid robotics project card" />
-  </a>
+  <br/><br/>
+
+  <img width="75%" src="https://streak-stats.demolab.com?user=Sam29W&theme=transparent&hide_border=true&ring=C9A96E&fire=C9A96E&currStreakLabel=C9A96E&sideLabels=D6D6D6&dates=999999" alt="GitHub contribution streak"/>
+
+  <br/><br/>
+
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub contribution activity summary"/>
 
 </div>
 
-### 01 — YOLO Object Detection Pro
-
-A computer-vision project exploring object detection, multiple YOLO model variants, and image/video processing workflows.
-
-- Object detection and model integration.
-- Webcam and video-analysis workflows.
-- Detection configuration and alert-oriented features.
-
-**Focus:** Python · YOLO · Computer Vision
-
-[VIEW SOURCE CODE →](https://github.com/Sam29W/YOLO-Models)
-
-### 02 — Sally5 / CheckoutKit
-
-A checkout-platform project designed around the needs of Indian direct-to-consumer merchants.
-
-- Checkout flows and phone-OTP authentication.
-- Address management and payment orchestration.
-- COD-risk scoring and merchant dashboard capabilities.
-
-**Architecture:** NestJS · SvelteKit · PostgreSQL · Redis · Redpanda
-
-[VIEW SOURCE CODE →](https://github.com/Sam29W/Sally5)
-
-### 03 — Smartcart
-
-A smart shopping cart project exploring technology-assisted retail workflows.
-
-**Focus:** Retail technology · Application development
-
-[VIEW SOURCE CODE →](https://github.com/Sam29W/smartcart)
-
-### 04 — Humanoid Robotics
-
-A robotics-focused project exploring humanoid systems and intelligent robotic behaviour.
-
-**Focus:** Robotics · Simulation · Intelligent systems
-
-[VIEW SOURCE CODE →](https://github.com/Sam29W/Humanoid)
+<p align="center">
+  <sub>Stats reflect public GitHub data and may be cached by their providers. Language cards describe repository contents, not proficiency.</sub>
+</p>
 
 ---
 
-## 04 / TECHNOLOGY LANDSCAPE
+## Tools I reach for
 
 <div align="center">
-
-  <h3>LANGUAGES</h3>
-
   <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=C9A96E" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=C9A96E" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=C9A96E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=C9A96E" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=C9A96E" alt="CSS3"/>
-
-  <h3>AI / MACHINE LEARNING</h3>
-
-  <img src="https://img.shields.io/badge/Computer_Vision-181818?style=for-the-badge&logo=opencv&logoColor=C9A96E" alt="Computer vision"/>
-  <img src="https://img.shields.io/badge/YOLO-181818?style=for-the-badge&logoColor=C9A96E" alt="YOLO"/>
-  <img src="https://img.shields.io/badge/Applied_AI-181818?style=for-the-badge&logoColor=C9A96E" alt="Applied AI"/>
-
-  <h3>WEB & BACKEND</h3>
-
   <img src="https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=C9A96E" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-181818?style=for-the-badge&logo=nodedotjs&logoColor=C9A96E" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/MongoDB-181818?style=for-the-badge&logo=mongodb&logoColor=C9A96E" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/REST_APIs-181818?style=for-the-badge&logoColor=C9A96E" alt="REST APIs"/>
-
-  <h3>DEVELOPER TOOLING</h3>
-
-  <img src="https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=C9A96E" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=C9A96E" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logo=visualstudiocode&logoColor=C9A96E" alt="VS Code"/>
-
+  <img src="https://img.shields.io/badge/NestJS-181818?style=for-the-badge&logo=nestjs&logoColor=C9A96E" alt="NestJS"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-181818?style=for-the-badge&logo=postgresql&logoColor=C9A96E" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-181818?style=for-the-badge&logo=opencv&logoColor=C9A96E" alt="Computer vision"/>
 </div>
 
-<p align="center">
-  <sub>Technology badges represent areas of development and learning, not a claim of equal proficiency in every tool.</sub>
-</p>
+<details>
+  <summary>More areas I'm exploring</summary>
+  <p>Machine learning · REST APIs · MongoDB · Git · GitHub Actions · Robotics · Automation</p>
+</details>
 
 ---
 
-## 05 / CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-EXPLORING-C9A96E?style=for-the-badge&logo=openai&logoColor=111111" alt="AI and ML exploring"/>
-  <img src="https://img.shields.io/badge/COMPUTER%20VISION-BUILDING-C9A96E?style=for-the-badge&logo=opencv&logoColor=111111" alt="Computer vision building"/>
-  <img src="https://img.shields.io/badge/ROBOTICS-LEARNING-C9A96E?style=for-the-badge&logo=ros&logoColor=111111" alt="Robotics learning"/>
-
-  <br/><br/>
-
-  <img width="90%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A96E&icon_color=C9A96E&text_color=D6D6D6&include_all_commits=true&custom_title=SAMITH%27S%20GITHUB%20STATS" alt="GitHub stats" />
-
-</div>
-
-<p align="center">
-  <sub>Activity is reflected through project work, learning builds, and practical system development across AI, robotics and software engineering.</sub>
-</p>
-
----
-
-## 06 / GITHUB ACHIEVEMENTS
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/PROJECTS-AI%20%7C%20ML%20%7C%20ROBOTICS-C9A96E?style=for-the-badge&logo=github&logoColor=111111" alt="Project focus"/>
-  <img src="https://img.shields.io/badge/BUILDING-REAL-WORLD-SYSTEMS-C9A96E?style=for-the-badge&logo=githubactions&logoColor=111111" alt="Building real-world systems"/>
-  <img src="https://img.shields.io/badge/LEARNING-BY-IMPLEMENTATION-C9A96E?style=for-the-badge&logo=githubcopilot&logoColor=111111" alt="Learning by implementation"/>
-
-  <br/><br/>
-
-  <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub profile detail summary"/>
-
-</div>
-
-<p align="center">
-  <sub>Engineering milestones built through applied projects, experimentation, and hands-on development.</sub>
-</p>
-
----
-
-## 07 / BEYOND THE CODE
-
-My goal is to become a stronger AI/ML engineer by combining model development with reliable software engineering.
-
-I'm especially interested in:
+## What I'm working toward
 
 - Building AI applications that solve concrete problems.
-- Understanding how machine-learning systems integrate with APIs and products.
-- Exploring computer vision and robotics.
-- Improving testing, documentation, deployment and system design.
-- Contributing to collaborative engineering projects.
+- Getting better at reliable APIs, testing, and system design.
+- Exploring computer vision and robotics through hands-on projects.
+- Collaborating on meaningful software and open-source work.
 
-I'm open to **AI/ML internships, software development opportunities and meaningful open-source collaboration**.
+I'm open to **AI/ML internships, software development opportunities, and thoughtful collaboration**.
 
 ---
 
-## 08 / CONNECT
-
 <div align="center">
-
   <a href="https://sam29w.github.io/My-Portfolio/">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Explore portfolio"/>
-  </a>
-
-  <br/><br/>
-
-  <a href="https://www.linkedin.com/in/samith-shivakumar-98901430a">
-    <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-181818?style=for-the-badge&logo=linkedin&logoColor=C9A96E" alt="Connect on LinkedIn"/>
-  </a>
-  <a href="https://github.com/Sam29W?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-181818?style=for-the-badge&logo=github&logoColor=C9A96E" alt="Explore repositories"/>
+    <img src="https://img.shields.io/badge/LET'S%20BUILD%20SOMETHING-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Visit my portfolio"/>
   </a>
 
   <br/><br/>
@@ -275,5 +151,4 @@ I'm open to **AI/ML internships, software development opportunities and meaningf
   <br/><br/>
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9A7B3F,50:17140D,100:08090B&height=110&section=footer" alt="Gold and black footer"/>
-
 </div>
