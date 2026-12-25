@@ -109,19 +109,7 @@ I engineer AI systems from model behavior to production infrastructure. My work 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sam29W&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07111F&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9&ring_color=2DD4BF" alt="GitHub statistics"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=10&hide_border=true&bg_color=07111F&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Sam29W&theme=transparent&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sam29W&theme=github_dark" alt="GitHub profile summary"/>
-
-<br/><br/>
-
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sam29W&theme=github_dark" alt="Repositories per language"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sam29W&theme=github_dark" alt="Commits per language"/>
 
