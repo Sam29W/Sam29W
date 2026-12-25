@@ -113,10 +113,6 @@ I engineer AI systems from model behavior to production infrastructure. My work 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sam29W&theme=github_dark" alt="Repositories per language"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sam29W&theme=github_dark" alt="Commits per language"/>
 
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sam29W&bg_color=07111F&color=2DD4BF&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
 </div>
 
 <sub>GitHub cards are generated from public repository data and may be cached. Language statistics represent repository code, not personal proficiency.</sub>
