@@ -107,6 +107,10 @@ I engineer AI systems from model behavior to production infrastructure. My work 
 
 ## 📊 GitHub analytics
 
+| `COMMITS · STARS · PULL REQUESTS · ISSUES` | `PUBLIC REPOSITORIES` |
+|:---:|:---:|
+| <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sam29W&theme=github_dark" alt="Total commits, stars, pull requests, and issues"/> | ![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSam29W&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=123B4A) |
+
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=10&hide_border=true&bg_color=07111F&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages"/>
