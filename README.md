@@ -107,15 +107,32 @@ I engineer AI systems from model behavior to production infrastructure. My work 
 
 ## 📊 GitHub analytics
 
+### At a glance
+
+<div align="center">
+
 | `COMMITS · STARS · PULL REQUESTS · ISSUES` | `PUBLIC REPOSITORIES` |
 |:---:|:---:|
 | <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sam29W&theme=github_dark" alt="Total commits, stars, pull requests, and issues"/> | ![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSam29W&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=123B4A) |
+
+</div>
+
+### Language breakdown
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam29W&layout=compact&langs_count=10&hide_border=true&bg_color=07111F&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sam29W&theme=github_dark" alt="Repositories per language"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sam29W&theme=github_dark" alt="Commits per language"/>
+
+</div>
+
+### Contribution activity
+
+<div align="center">
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Sam29W&theme=github-dark-blue&hide_border=true&background=07111F&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub contribution streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sam29W&bg_color=07111F&color=C9D1D9&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
 
 </div>
 
